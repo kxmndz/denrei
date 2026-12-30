@@ -1,0 +1,11 @@
+pub mod audio;
+pub mod config;
+pub mod context;
+pub mod inject;
+pub mod ipc;
+pub mod llm;
+pub mod markdown;
+pub mod routing;
+pub mod state;
+pub mod stt;
+pub mod ui;

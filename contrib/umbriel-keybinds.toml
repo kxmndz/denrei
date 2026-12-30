@@ -1,0 +1,7 @@
+# Drop-in keybinds for ~/.config/umbriel/cfg/keybinds.toml under [keybinds]
+# Tap (<200ms) XF86Launch1 (ROG key) to open quick prompt bar; hold (>=200ms) to dictate AI query.
+# Hold or tap Shift+XF86Launch1 for raw dictation directly into the focused window.
+
+[keybinds]
+"XF86Launch1" = { action = "spawn denrei ctl press --mode query", release = "spawn denrei ctl release", repeat = false }
+"Shift+XF86Launch1" = { action = "spawn denrei ctl press --mode dictate", release = "spawn denrei ctl release", repeat = false }

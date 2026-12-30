@@ -1,0 +1,4 @@
+[env]
+# bindgen + libclang 23 emits an opaque `whisper_full_params`; use whisper-rs-sys' bundled bindings
+# (generated for the exact vendored whisper.cpp revision) instead.
+WHISPER_DONT_GENERATE_BINDINGS = "1"

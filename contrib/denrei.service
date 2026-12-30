@@ -1,0 +1,17 @@
+[Unit]
+Description=Denrei Wayland AI Button Daemon
+Documentation=file:///home/kxmndz/Projects/denrei
+PartOf=graphical-session.target
+After=graphical-session.target pipewire.service
+
+[Service]
+Type=simple
+ExecStart=%h/.local/bin/denrei daemon
+Restart=on-failure
+RestartSec=1
+# Ensure Denrei never touches or wakes the discrete RX 6800S GPU from D3cold
+UnsetEnvironment=DRI_PRIME
+Environment=RUST_LOG=denrei=info
+
+[Install]
+WantedBy=graphical-session.target
